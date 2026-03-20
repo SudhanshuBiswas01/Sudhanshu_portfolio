@@ -10,17 +10,17 @@
 
 const CONFIG = {
 
-  // ─── Personal Info ───────────────────────────────────────────
-  name: "Ruthran Raghavan",
-  title: "Chief AI Scientist",
-  tagline: "Designing and deploying enterprise-grade AI systems that deliver measurable ROI.",
-  roles: ["Chief AI Scientist", "AI Automation Expert", "Multi-Agent Orchestrator", "Corporate Trainer"],
+   // ─── Personal Info ───────────────────────────────────────────
+  name: "Sudhanshu G Biswas",
+  title: "AI Engineer & Data Science Expert",
+  tagline: "I build **POWERFUL**, **REAL-WORLD AI SYSTEMS** that create impact and solve complex problems.",
+  roles: ["AI Engineer", "Data Science Expert", "Machine Learning Specialist", "Full Stack Developer"],
 
   about: {
     description: [
-      "I'm a Chief AI Scientist with 10+ years of experience designing, developing, and deploying enterprise-grade AI systems, specializing in LLM-powered applications and multi-agent orchestration.",
-      "Expert in building advanced RAG pipelines and complex automation workflows using LangChain and LangGraph to bridge the gap between cutting-edge AI research and real-world scalability.",
-      "A leading corporate trainer who has delivered 10,000+ hours of AI training to over 5,000 learners worldwide, enabling organizations to achieve 10x productivity improvements."
+      "I am an **ENGINEER** and a **PROFESSIONAL AI & DATA SCIENCE EXPERT** focused on building intelligent systems that solve real-world problems with precision and scalability.",
+      "Specialized in **AI, MACHINE LEARNING, DATA SCIENCE, AND FULL-STACK DEVELOPMENT**, I create solutions that are not just functional but **IMPACTFUL and FUTURE-READY**.",
+      "Driven by **DISCIPLINE, CONSISTENCY, AND EXECUTION**, I continuously push myself to operate at a **HIGH-PERFORMANCE LEVEL** and deliver **TOP-TIER RESULTS**."
     ],
     resumeUrl: "docs/resume.pdf",
     avatarUrl: "assets/images/profile.jpeg"  // Leave empty to use generated initials avatar
